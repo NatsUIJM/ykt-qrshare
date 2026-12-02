@@ -1,0 +1,5 @@
+gradio
+qrcode
+pillow
+pyperclip
+pyngrok

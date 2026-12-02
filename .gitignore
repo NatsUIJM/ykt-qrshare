@@ -1,0 +1,9 @@
+.DS_Store
+.venv
+venv
+.gradio
+.claude
+__pycache__/
+*.py[cod]
+*.zip
+.env
